@@ -1,0 +1,6 @@
+# rfs2-1aff81
+*.user
+.DS_Store
+__pycache__/
+.venv/
+# 3rw4-a362
