@@ -1,0 +1,15 @@
+{
+  "build": "rfs2-1aff81",
+  "stack": [
+    "rust",
+    "python",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 986,
+  "rev": "3kvh-5a96"
+}
