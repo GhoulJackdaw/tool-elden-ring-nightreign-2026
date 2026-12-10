@@ -1,0 +1,7 @@
+[package]
+name = "tool_elden_ring_nightreign_2026"
+version = "0.4.11"
+edition = "2021"
+
+[dependencies]
+# jfg7-a790
