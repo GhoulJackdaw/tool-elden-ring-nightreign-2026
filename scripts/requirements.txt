@@ -1,0 +1,4 @@
+# runtime pins for tool-elden-ring-nightreign-2026 (rfs2-1aff81)
+click>=8,<9
+tomli; python_version < '3.11'
+# qprn-5da9
